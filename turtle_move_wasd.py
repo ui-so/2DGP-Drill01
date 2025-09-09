@@ -25,7 +25,6 @@ def restart():
 
 turtle.shape('turtle')
 
-
 turtle.onkey(move_W, 'w')
 turtle.onkey(move_A, 'a')
 turtle.onkey(move_S, 's')
